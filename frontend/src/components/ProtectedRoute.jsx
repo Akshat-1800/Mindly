@@ -86,7 +86,6 @@ function ProtectedRoute() {
   if (
     onboardingCompleted &&
     !questionnaireCompleted &&
-    !isOnboardingRoute &&
     !isQuestionnaireRoute
   ) {
     return <Navigate to="/questionnaire" replace />;
